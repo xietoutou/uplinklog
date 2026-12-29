@@ -21,6 +21,16 @@ It is a small, original Python application for people whose connection "drops so
 - **Notes on outages.** Add a repair ticket number or what you found to any outage.
 - **Three languages.** English, Simplified Chinese and Traditional Chinese for the interface and the notifications.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Outages](docs/screenshots/02-outages.png) | ![Speed tests](docs/screenshots/03-speed.png) |
+| ![Monthly report](docs/screenshots/04-report.png) | ![Settings](docs/screenshots/06-settings.png) |
+| ![Chinese interface](docs/screenshots/08-overview-zh.png) | ![Phone](docs/screenshots/09-phone.png) |
+
+The full monthly report: [04b-report-full.png](docs/screenshots/04b-report-full.png).
+
 ## Install on a TerraMaster NAS
 
 Install **UplinkLog** from the TOS 7 App Center, then open it from the desktop (port 18256).
